@@ -42,4 +42,6 @@ The archives accept no issues or pull requests: report what you find to the proj
 
 The repositories in this archive are read-only copies. Credit remains with the original authors, and the original licenses apply.
 
+The text of this page and its banner are © 2026 Gnutella2 Community, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 [Browse all repositories →](https://github.com/orgs/gnutella2-community/repositories)
