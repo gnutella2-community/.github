@@ -1,4 +1,4 @@
-![Gnutella2 Community](./assets/gnutella2.png)
+![Gnutella2 Community](https://raw.githubusercontent.com/gnutella2-community/.github/main/profile/assets/gnutella2.png)
 
 Gnutella2 Community is an independent, unofficial home for three active **Gnutella2 (G2)** projects and an archive of older G2 and related peer-to-peer code kept for study. [Prev-I](https://github.com/Prev-I) is currently the sole organization owner and maintainer. Contributors are welcome.
 
