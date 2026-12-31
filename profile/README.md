@@ -10,9 +10,11 @@ This organization does not represent the Gnutella2 network, the original Shareaz
 | --- | --- |
 | [Shareaza fork](https://github.com/gnutella2-community/Shareaza) | Unofficial, maintained Windows builds of Shareaza, the original G2 client |
 | [gwc-edge](https://github.com/gnutella2-community/gwc-edge) | An open-source GWebCache for G2, with optional classic Gnutella support |
-| [Gnutella2 Protocol Reference](https://github.com/gnutella2-community/gnutella2-spec) | A working draft documenting historical sources, evidence of client behavior and proposals for compatible changes. It claims no authority over any client. |
+| [Gnutella2 Protocol Reference](https://github.com/gnutella2-community/gnutella2-spec) | A working draft that describes G2 packets, with the evidence for each claim. It covers every root packet that the G2 wiki lists, and claims no authority over any client. |
 
-These take issues and pull requests, and help is welcome. To report a security problem in one of them, follow its `SECURITY.md`.
+**Experiment:** [g2ctl](https://github.com/gnutella2-community/g2ctl) is a command-line tool, written in Blood, for studying how G2 packets are encoded. It is alpha software with no release, and it is not for use on the public network.
+
+These projects take issues and pull requests, and help is welcome. To report a security problem in one of them, follow its `SECURITY.md`.
 
 ### The archive
 
@@ -24,6 +26,7 @@ The repositories below are read-only copies of older projects, kept so their cod
 | --- | --- |
 | How a client finds its first peers | [Beacon Cache](https://github.com/gnutella2-community/beaconcache), a PHP implementation of GWebCache |
 | How a G2 leaf connects to hubs | [Sharelin](https://github.com/gnutella2-community/sharelin) for Linux and [Adagio](https://github.com/gnutella2-community/adagio) in Ada |
+| How a G2 hub works | [g2cd](https://github.com/gnutella2-community/g2cd), a hub for Unix servers, in C |
 | How multi-network clients are designed | [Envy](https://github.com/gnutella2-community/Envy) and [Quazaa](https://github.com/gnutella2-community/Quazaa), two projects inspired by Shareaza |
 | How a client uses a network library | [Gnucleus](https://github.com/gnutella2-community/Gnucleus) and its [GnucDNA](https://github.com/gnutella2-community/GnucDNA) library |
 | How Direct Connect differs from G2 | [DC++](https://github.com/gnutella2-community/dcplusplus), a Direct Connect client |
